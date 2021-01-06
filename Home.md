@@ -1,4 +1,4 @@
-# Welcome to the The-Castle-Engineer wiki!
+# Welcome to the The Castle Engineer wiki!
 
 This is where I will post some in depth explanations for the components of the game (If I ever have the time).
 
