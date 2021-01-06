@@ -2,7 +2,7 @@
 
 This is where I will post some in depth explanations for the components of the game (If I ever have the time).
 
-The physics test and gameplay videos of each level can also be found on the wiki pages.
+The physics tests and gameplay videos of each level can also be found on the wiki pages.
 
 I recommend you to read "The_Castle_Engineer_GDD.pdf" from the main page before proceeding to this wiki. 
 
