@@ -1,0 +1,1 @@
+Click on the image to open up the Walkthrough video of the level 1:
