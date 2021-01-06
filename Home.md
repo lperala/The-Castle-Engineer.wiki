@@ -4,6 +4,8 @@ This is where I will post some in depth explanations for the components of the g
 
 The physics test and gameplay videos of each level can also be found on the wiki pages.
 
+I recommend you to read "The_Castle_Engineer_GDD.pdf" before proceeding here. This game design document can be found on the main page to this project. 
+
 ## TLDR; The Castle Engineer
 
 ### What is The Castle Engineer?
