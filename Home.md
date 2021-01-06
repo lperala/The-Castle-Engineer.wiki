@@ -1,3 +1,5 @@
 Welcome to the The-Castle-Engineer wiki!
 
-The gameplay videos of each level can be found here. Some development videos might be added in the future.
+In this wiki section I will go through the components of The Castle Engineer. 
+
+The gameplay videos of each level can also be found on one of the wiki pages.
