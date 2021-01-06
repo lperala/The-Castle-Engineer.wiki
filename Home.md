@@ -1,10 +1,8 @@
 # Welcome to the The Castle Engineer wiki!
 
-This is where I will post some in depth explanations for the components of the game (If I ever have the time).
+This is where I will post some in depth explanations for the components of the game (If I ever have the time). The physics tests and gameplay videos of each level can also be found here.
 
-The physics tests and gameplay videos of each level can also be found on the wiki pages.
-
-I recommend you to read "The_Castle_Engineer_GDD.pdf" from the main page before proceeding to this wiki. 
+I recommend you to read "The_Castle_Engineer_GDD.pdf" from the main page before proceeding!
 
 ## TLDR; The Castle Engineer
 
